@@ -32,6 +32,14 @@ const caseStudies = [
     detail: "Evidence-first reporting, cross-language context, and human judgment.",
     href: "/case-studies/engineering-intelligence",
   },
+  {
+    number: "04",
+    eyebrow: "EV navigation dashboard · In progress",
+    title: "Keeping the next driving decision in view.",
+    summary: "An ongoing automotive UX project exploring navigation, charging-stop decisions, and low-battery guidance on a dashboard display.",
+    detail: "Three screen studies, information hierarchy, and the tradeoffs still being tested.",
+    href: "/case-studies/ev-navigation",
+  },
 ];
 
 export default function CaseStudiesPage() {
@@ -45,7 +53,7 @@ export default function CaseStudiesPage() {
       <section className="case-studies-index-hero">
         <p className="eyebrow">Case studies</p>
         <h1>Work shaped by clear questions and careful iteration.</h1>
-        <p>Three projects that show how I approach reusable systems, product interfaces, and engineering context.</p>
+        <p>Four projects spanning reusable systems, product interfaces, engineering context, and an ongoing automotive UX exploration.</p>
       </section>
 
       <section className="case-studies-list" aria-label="Case studies">

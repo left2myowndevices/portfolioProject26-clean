@@ -240,6 +240,9 @@ footer p { margin: 0; font-family: var(--font-sans); }
 .case-study-phase-copy > p:last-child { margin: 20px 0 0; color: var(--muted); font-size: .93rem; line-height: 1.75; }
 .case-study-phase figure { margin: 0; border: 1px solid var(--border); background: #202427; }
 .case-study-phase img { display: block; width: 100%; height: auto; }
+.ev-navigation-case .case-study-phase-copy > p:not(.case-study-number) { margin: 20px 0 0; color: var(--muted); font-size: .93rem; line-height: 1.75; }
+.ev-navigation-case .case-study-phase figure { align-self: start; background: var(--surface-alt); }
+.ev-navigation-case figcaption { padding: 14px 18px; color: var(--muted); font-family: var(--font-sans); font-size: .75rem; line-height: 1.6; }
 .case-study-takeaway { padding: 132px 0 150px; }
 .case-study-takeaway > p:last-child { max-width: 540px; margin-top: 26px; }
 .case-studies-index-hero, .case-studies-list { width: min(calc(100% - (var(--page-gutter) * 2)), var(--content-max)); margin-inline: auto; }
