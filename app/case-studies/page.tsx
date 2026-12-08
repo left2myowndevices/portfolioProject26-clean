@@ -32,14 +32,6 @@ const caseStudies = [
     detail: "Evidence-first reporting, cross-language context, and human judgment.",
     href: "/case-studies/engineering-intelligence",
   },
-  {
-    number: "04",
-    eyebrow: "Workflow refinement",
-    title: "Making a dense upload flow easier to use.",
-    summary: "An anonymized internal-workflow refinement that makes high-density data entry easier to scan, understand, and review.",
-    detail: "Hierarchy, accessible affordances, and clear working surfaces.",
-    href: "/case-studies/batch-upload",
-  },
 ];
 
 export default function CaseStudiesPage() {
@@ -53,7 +45,7 @@ export default function CaseStudiesPage() {
       <section className="case-studies-index-hero">
         <p className="eyebrow">Case studies</p>
         <h1>Work shaped by clear questions and careful iteration.</h1>
-        <p>Four projects that show how I approach reusable systems, product interfaces, engineering context, and high-density workflow design.</p>
+        <p>Three projects that show how I approach reusable systems, product interfaces, and engineering context.</p>
       </section>
 
       <section className="case-studies-list" aria-label="Case studies">
