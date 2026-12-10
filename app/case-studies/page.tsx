@@ -31,6 +31,7 @@ const caseStudies = [
     summary: "A self-initiated concept for reading maintainability signals across different application surfaces without turning people into metrics.",
     detail: "Evidence-first reporting, cross-language context, and human judgment.",
     href: "/case-studies/engineering-intelligence",
+    hidden: true, // Temporarily unlisted; keep the case study available to restore.
   },
   {
     number: "04",
@@ -41,6 +42,8 @@ const caseStudies = [
     href: "/case-studies/ev-navigation",
   },
 ];
+
+const visibleCaseStudies = caseStudies.filter((caseStudy) => !caseStudy.hidden);
 
 export default function CaseStudiesPage() {
   return (
@@ -53,13 +56,13 @@ export default function CaseStudiesPage() {
       <section className="case-studies-index-hero">
         <p className="eyebrow">Case studies</p>
         <h1>Work shaped by clear questions and careful iteration.</h1>
-        <p>Four projects spanning reusable systems, product interfaces, engineering context, and an ongoing automotive UX exploration.</p>
+        <p>Selected projects spanning reusable systems, product interfaces, and an ongoing automotive UX exploration.</p>
       </section>
 
       <section className="case-studies-list" aria-label="Case studies">
-        {caseStudies.map((caseStudy) => (
-          <article className="case-study-preview" key={caseStudy.number}>
-            <p className="case-study-number">{caseStudy.number}</p>
+        {visibleCaseStudies.map((caseStudy, index) => (
+          <article className="case-study-preview" key={caseStudy.href}>
+            <p className="case-study-number">{String(index + 1).padStart(2, "0")}</p>
             <div>
               <p className="eyebrow">{caseStudy.eyebrow}</p>
               <h2>{caseStudy.title}</h2>
